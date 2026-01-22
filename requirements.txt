@@ -1,0 +1,8 @@
+# Core dependencies
+PyMuPDF>=1.23.0      # PDF processing (fitz)
+Pillow>=10.0.0       # Image processing
+numpy>=1.24.0        # Array operations
+pyarrow>=14.0.0      # Parquet export
+
+# Optional: Progress bar
+tqdm>=4.65.0
